@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>NSMicrophoneUsageDescription</key>
+    <string>Rob-int-hood needs access to your microphone to transcribe interview questions.</string>
+    <key>NSCameraUsageDescription</key>
+    <string>Rob-int-hood needs access to screen recording to capture interview screens.</string>
+    <key>NSScreenCaptureDescription</key>
+    <string>Rob-int-hood needs access to capture your screen to analyze interview questions.</string>
+    <key>NSAppleEventsUsageDescription</key>
+    <string>Rob-int-hood needs to list windows so you can select which one to capture during interviews.</string>
+</dict>
+</plist>
+
